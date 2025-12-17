@@ -16,6 +16,7 @@ import {
   getDefaultSurveyPreset,
   hiddenFieldsDefault,
 } from "@/app/lib/survey-builder";
+import { craftCMSCommunitySurvey2025 } from "@/app/lib/surveys/craft-cms-community-survey-2025";
 import { createI18nString } from "@/lib/i18n/utils";
 
 const cartAbandonmentSurvey = (t: TFunction): TTemplate => {
@@ -3540,6 +3541,7 @@ const supportiveWorkCulture = (t: TFunction): TTemplate => {
 };
 
 export const templates = (t: TFunction): TTemplate[] => [
+  craftCMSCommunitySurvey2025(t),
   cartAbandonmentSurvey(t),
   siteAbandonmentSurvey(t),
   productMarketFitSuperhuman(t),
